@@ -1,1 +1,2 @@
-# wbb-books-web
+# WBB Books deployment
+Built GitHub Pages artifacts only.
