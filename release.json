@@ -1,13 +1,13 @@
 {
   "version": "1.1.0",
-  "sourceCommit": "ed0727ddd1e5ea1aa504e77ff1d2fb22da79f768",
-  "builtAt": "2026-12-30T18:28:05.120Z",
+  "sourceCommit": "034cc97ed82d464782b5cea72476ef2f90c135ea",
+  "builtAt": "2026-12-31T05:03:28.592Z",
   "assets": [
-    "assets/app.b3266d9178db5112.js",
-    "assets/style.f1b0150cfd5ee7e3.css",
+    "assets/app.d390d8151307e3eb.js",
+    "assets/style.56f02bb8e957abf9.css",
     "assets/model.936df7be4c648a25.js",
     "assets/supabase-2.49.4.fda9d67f80cce407.js",
-    "assets/appearance.f9c048cd91d50a75.js",
-    "assets/preference-store.2540dfa41b2af0f2.js"
+    "assets/appearance.867f511cb6ad9d8c.js",
+    "assets/preference-store.1d5ff590a2e3c906.js"
   ]
 }
