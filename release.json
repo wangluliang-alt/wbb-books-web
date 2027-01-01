@@ -1,9 +1,9 @@
 {
   "version": "1.1.0",
-  "sourceCommit": "034cc97ed82d464782b5cea72476ef2f90c135ea",
-  "builtAt": "2026-12-31T05:03:28.592Z",
+  "sourceCommit": "5d2075187b2d1075f72dcbd229350dd088fbcd25",
+  "builtAt": "2027-01-01T06:46:26.222Z",
   "assets": [
-    "assets/app.d390d8151307e3eb.js",
+    "assets/app.061709b64cd4702b.js",
     "assets/style.56f02bb8e957abf9.css",
     "assets/model.936df7be4c648a25.js",
     "assets/supabase-2.49.4.fda9d67f80cce407.js",
